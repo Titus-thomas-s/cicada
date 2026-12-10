@@ -29,6 +29,7 @@ let targetLanguages: [Lang] = [
     .init(name: "Français", locale: "fr", code: "fr"),
     .init(name: "Deutsch", locale: "de", code: "de"),
     .init(name: "Português", locale: "pt", code: "pt"),
+    .init(name: "العربية", locale: "ar", code: "ar"),
 ]
 
 func translationCode(forSystemLanguage id: String) -> String {
@@ -78,6 +79,7 @@ func initialSourceLanguage(candidates: [Lang], last: String?, systemLanguages pr
 
 func speakLocale(forLanguage code: String) -> String {
     if code.hasPrefix("zh") { return "zh-CN" }
+    if code == "ar" { return "ar-SA" }
     return sourceLanguages.first { $0.code == code }?.locale ?? "en-US"
 }
 

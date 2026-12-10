@@ -77,6 +77,8 @@ import Testing
     @Test func speakLocaleComesFromMyLanguage() {
         #expect(speakLocale(forLanguage: "zh-TW") == "zh-CN")
         #expect(speakLocale(forLanguage: "ja") == "ja-JP")
+        #expect(speakLocale(forLanguage: "ar") == "ar-SA")
+        #expect(targetLanguages.contains { $0.code == "ar" })
         #expect(speakLocale(forLanguage: "it") == "en-US")
     }
 

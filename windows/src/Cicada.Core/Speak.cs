@@ -59,6 +59,7 @@ public static class VoiceCatalog
         "fr" => "Merci à tous. Regardons ensemble le calendrier de lancement.",
         "de" => "Danke an alle. Schauen wir uns den Zeitplan für den Start an.",
         "pt" => "Obrigado a todos. Vamos ver o cronograma de lançamento.",
+        "ar" => "شكرًا لكم جميعًا. دعونا نراجع الجدول الزمني للإطلاق ونحدد من المسؤول عن اختبارات الميكروفون.",
         _ => "Thanks everyone. Let's look at the launch timeline and decide who owns the microphone tests.",
     };
 }

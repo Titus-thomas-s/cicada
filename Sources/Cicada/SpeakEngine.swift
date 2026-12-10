@@ -886,7 +886,7 @@ final class SpeakEngine {
     }
 
     func preview() {
-        Task { await speak(targetCode.hasPrefix("zh") ? "这是对方会听到的声音。" : "This is the voice the room will hear.", language: targetCode) }
+        Task { await speak(targetCode.hasPrefix("zh") ? "这是对方会听到的声音。" : targetCode == "ar" ? "هذا هو الصوت الذي سيسمعه الطرف الآخر." : "This is the voice the room will hear.", language: targetCode) }
     }
 }
 
